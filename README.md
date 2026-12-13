@@ -1,4 +1,4 @@
-# ecommerce-marketing-powerbi-analysis
+# Ecommerce Marketing Powerbi Analysis
 End-to-end Power BI &amp; DAX dashboard analyzing e-commerce marketing channel profitability, gross margins, and conversion funnels.
 # E-Commerce Marketing & Conversion Performance Dashboard (Power BI & DAX)
 
